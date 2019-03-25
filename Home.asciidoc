@@ -1,0 +1,6 @@
+Welcome to the quartz wiki!
+
+== How to create "quick" release with tag
+
+  ./mvnw versions:set -DgenerateBackupPoms=false -DnewVersion=2.3.2-SNAPSHOT
+
